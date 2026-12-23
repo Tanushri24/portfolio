@@ -1,3 +1,5 @@
+
+
 export const me = {
   name: 'Tanushri Mishra',
   title: ['MERN Stack Developer', 'React.js Developer', 'Frontend Developer'],
@@ -68,42 +70,38 @@ export const jobs = [
 export const projects = [
   {
     name: 'Indian MSME Portal',
-    kind: 'dashboard',
-    url: 'https://v1.indianmsme.in/',
+    image: './imges/indian.png',
+    url: 'https://indianmsme.in/',
     text: 'A scalable vendor management platform with a responsive UI, REST API integration and dashboards designed around clear user flows.',
     features: ['Vendor registration', 'Profile management', 'Proposal tracking'],
-    tech: ['React.js', 'REST APIs'],
+    tech: ['React.js', 'REST APIs','Node js','Express js','MongoDb','Typescript',"Material Ui"],
   },
   {
     name: 'Cryptocurrency Price Tracker',
-    kind: 'chart',
+    image: './imges/crypto.png',
     url: 'https://cryptomania611.netlify.app/',
     text: 'A data-driven React app using the CoinGecko API to present real-time and historical cryptocurrency data.',
-    features: [
-      'Search and pagination',
-      'Authentication',
-      'Real-time and historical data',
-    ],
-    tech: ['React.js', 'CoinGecko API', 'Netlify'],
+    features: ['Search and pagination', 'Authentication', 'Real-time and historical data'],
+    tech: ['React.js', 'javascript','CoinGecko API', 'Netlify',"Material Ui"],
   },
   {
     name: 'Kabia Travels Website',
-    kind: 'travel',
+    image: './imges/kabia.png',
     url: 'https://kabiatravels.yourholiday.me/',
     text: 'A responsive travel booking website with a clean interface for both mobile and desktop visitors.',
     features: ['Mobile and desktop layouts', 'Smooth navigation', 'Structured content'],
-    tech: ['HTML', 'CSS', 'JavaScript'],
+    tech: ['HTML', 'CSS', 'JavaScript','php',"Tailwind css",'Material Ui'],
   },
   {
     name: 'Maruti Hospital Website',
-    kind: 'hospital',
+    image: './imges/hospital.webp',
     text: 'A multi-page responsive website UI, designed and built from scratch to present hospital services and information.',
     features: [
       'Multi-page structure',
       'Accessibility-focused layout',
       'Service information pages',
     ],
-    tech: ['Responsive web UI'],
+    tech: ['Responsive web UI','Html','Css','Bootstrap'],
   },
 ]
 export const education = [

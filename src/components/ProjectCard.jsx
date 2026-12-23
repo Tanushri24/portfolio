@@ -11,7 +11,7 @@ export default function ProjectCard({ project: p }) {
       whileHover={{ y: -8 }}
       className="card group flex flex-col overflow-hidden !p-0"
     >
-      <ProjectPreview kind={p.kind} />
+      <ProjectPreview image={p.image} name={p.name} />
       <div className="flex flex-1 flex-col gap-4 p-7">
         <h3 className="text-xl font-semibold">{p.name}</h3>
         <p>{p.text}</p>
